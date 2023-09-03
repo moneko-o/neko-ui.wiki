@@ -13,7 +13,7 @@
 [size-url]: https://packagephobia.com/result?p=neko-ui@latest
 [download-tag]: https://img.shields.io/npm/dm/neko-ui.svg?logo=docusign
 
-# Welcome to the Neko UI wiki!
+# Neko UI
 
 🐾 🐾 🐾 🐾
 
